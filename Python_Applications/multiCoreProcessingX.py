@@ -9,7 +9,7 @@ def sumCube(no):
     return sum
 
 def main():
-    print("Pid Of main process : ",os.getppid())
+    print("Pid Of main process : ",os.getppid())6
     start_time = time.perf_counter()
     data = [10000000,20000000,30000000,40000000,50000000]
     result = []
