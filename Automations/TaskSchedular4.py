@@ -10,7 +10,9 @@ def main():
     schedule.every(5).seconds.do(display)
     # wait for the scheduled task to run
     
-    
-
+    while True:
+        schedule.run_pending()
+        time.sleep(1)
+        display()
 if(__name__=="__main__"):
     main()
