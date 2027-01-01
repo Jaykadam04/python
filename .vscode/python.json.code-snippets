@@ -1,0 +1,14 @@
+{
+	"Python Main Boilerplate": {
+		"prefix": "pymain",
+		"body": [
+			"def main():",
+			"    $1",
+			"",
+			"",
+			"if __name__ == \"__main__\":",
+			"    main()"
+		],
+		"description": "Insert standard Python main function boilerplate"
+	}
+}
